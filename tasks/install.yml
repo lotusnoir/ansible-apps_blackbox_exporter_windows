@@ -2,7 +2,7 @@
 - name: Assert Windows OS
   ansible.builtin.assert:
     that:
-      - ansible_os_family == "Windows"
+      - ansible_facts.os_family == "Windows"
     fail_msg: "This role supports Windows only"
 
 - name: Create installation directory
