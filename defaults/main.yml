@@ -6,7 +6,7 @@ blackbox_exporter_install_dir: "C:\\blackbox_exporter"
 
 blackbox_exporter_file: "blackbox_exporter-{{ blackbox_exporter_version }}.windows-amd64.zip"
 blackbox_exporter_download_url: >-
-  "https://github.com/prometheus/blackbox_exporter/releases/download/v{{ blackbox_exporter_version }}/{{ blackbox_exporter_file }}"
+  https://github.com/prometheus/blackbox_exporter/releases/download/v{{ blackbox_exporter_version }}/{{ blackbox_exporter_file }}
 
 blackbox_exporter_listen_address: "0.0.0.0:9103"
 
