@@ -18,6 +18,7 @@ Installs Prometheus Blackbox Exporter on Windows from the GitHub release, deploy
 Compares the version reported by the installed `blackbox_exporter.exe` with `blackbox_exporter_version` and, only when they differ, downloads the release archive, checks its SHA256 and replaces the binary. Then deploys `blackbox.yml` and creates and starts the service with NSSM. A change of the configuration or of the service options restarts the service.
 
 ## Requirements
+
 - Collections `ansible.windows` and `community.windows`
 - NSSM on the host (`nssm.exe` in the PATH), installed for example by `ansible-apps_nssm_windows`
 
@@ -71,7 +72,7 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 
 ## Generated files layout
 
-```
+```text
 {{ blackbox_exporter_install_dir }}\blackbox_exporter.exe
 {{ blackbox_exporter_install_dir }}\blackbox.yml
 

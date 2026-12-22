@@ -47,7 +47,6 @@ cache:
 changelog:
   stage: changes
   image: lotusnoir/gitlab_pipeline_bot:latest
-  needs:
   artifacts:
     paths:
       - CHANGELOG.md
