@@ -32,6 +32,13 @@ Compares the version reported by the installed `blackbox_exporter.exe` with `bla
 
 See [variables](/defaults/main.yml) for the full list with raw defaults.
 
+### Source of the files
+
+| Variable | Default | Description |
+|----------|---------|--------------|
+| `blackbox_exporter_install_origin` | `internet` | `internet`: download, `local`: copy the file from the controller. |
+| `blackbox_exporter_local_files` | see defaults | File on the controller, used when `blackbox_exporter_install_origin` is `local`. Its checksum is not verified. |
+
 ### Install
 
 | Variable | Default | Description |
