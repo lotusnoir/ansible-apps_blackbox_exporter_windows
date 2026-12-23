@@ -43,7 +43,7 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 
 | Variable | Default | Description |
 |----------|---------|--------------|
-| `blackbox_exporter_version` | `0.27.0` | Release to install, without the leading `v`. |
+| `blackbox_exporter_version` | `0.30.0` | Release to install, without the leading `v`. |
 | `blackbox_exporter_install_dir` | `C:\blackbox_exporter` | Directory of the binary and of its configuration. |
 | `blackbox_exporter_file` | `blackbox_exporter-<version>.windows-amd64.zip` | Archive name; the folder inside the archive must have the same name without `.zip`. |
 | `blackbox_exporter_download_url` | GitHub release URL | URL of the archive. |
